@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <title>全世界最厲害的網頁</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body {
+            background: linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%);
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #222;
+            text-align: center;
+        }
+        .container {
+            margin-top: 10vh;
+        }
+        h1 {
+            font-size: 3em;
+            margin-bottom: 0.5em;
+            animation: bounce 1s infinite alternate;
+        }
+        @keyframes bounce {
+            to { transform: translateY(-20px); }
+        }
+        .btn {
+            background: #66a6ff;
+            color: #fff;
+            border: none;
+            padding: 1em 2em;
+            font-size: 1.2em;
+            border-radius: 30px;
+            cursor: pointer;
+            box-shadow: 0 4px 20px rgba(102,166,255,0.2);
+            transition: background 0.3s;
+        }
+        .btn:hover {
+            background: #89f7fe;
+        }
+        footer {
+            margin-top: 5vh;
+            color: #555;
+            font-size: 0.9em;
+        }
+    </style>
+    <script>
+        function showMessage() {
+            alert('你正在瀏覽全世界最厲害的網頁！');
+        }
+    </script>
+</head>
+<body>
+    <div class="container">
+        <h1>🌏 全世界最厲害的網頁 🌟</h1>
+        <p>這個網頁結合了美麗的設計、互動功能與現代技術！</p>
+        <button class="btn" onclick="showMessage()">點我體驗厲害功能</button>
+    </div>
+    <footer>
+        &copy; 2025 最厲害的網頁 | 由 AI 協助生成
+    </footer>
+</body>
+</html>
